@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Dovi &amp; Hanni · 20 janvier 2027</title>
+<meta name="description" content="Dovi & Hanni : invitation au mariage, mercredi 20 janvier 2027 · Wedding invitation · הזמנה לחתונה">
+<meta property="og:title" content="Dovi & Hanni · 20.01.2027">
+<meta property="og:description" content="Vous êtes invités · You are invited · הנכם מוזמנים">
+<meta property="og:image" content="https://mariage-dovi-hanni.github.io/img/partage.jpg">
+<meta name="theme-color" content="#fcf4eb">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%237c3626'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23e2c48a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Bona+Nova:wght@400;700&family=Marcellus&family=Pinyon+Script&display=swap">
+<link rel="preload" as="image" href="img/fleurs-hd.png">
+<link rel="preload" as="image" href="img/fleurs-bg.png">
+<link rel="preload" as="image" href="img/fleurs-hg.png">
+<link rel="preload" as="image" href="img/fleurs-bd.png">
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body class="ferme">
+
+<svg width="0" height="0" class="reserve" aria-hidden="true"><defs>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21.5s-7-6.3-7-11.7a7 7 0 0 1 14 0c0 5.4-7 11.7-7 11.7z"/><circle cx="12" cy="9.8" r="2.6"/></symbol>
+<symbol id="i-nav" viewBox="0 0 24 24"><path d="M20.5 3.5 3.5 10.6l7 2.9 2.9 7z"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 2.8V7M16 2.8V7M12 12.8v5M9.5 15.3h5"/></symbol>
+</defs></svg>
+
+<div class="outils" id="outils">
+  <div class="seg" role="group" aria-label="Langue / Language / שפה" dir="ltr"><span class="pouce" aria-hidden="true"></span><button type="button" data-langue="fr" lang="fr">FR</button><button type="button" data-langue="en" lang="en">EN</button><button type="button" data-langue="he" lang="he">עברית</button></div>
+  <button type="button" class="rond" id="musique" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="hp" d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.500z"/><path class="o1" d="M15 9a4.2 4.2 0 0 1 0 6"/><path class="o2" d="M17.6 6.4a8 8 0 0 1 0 11.2"/><path class="x" d="M15.5 9.5l5 5M20.5 9.500l-5 5"/></svg></button>
+</div>
+<p class="bulle" id="bulle" role="status" hidden></p>
+
+<div id="ouverture">
+  <div class="volet volet-g" aria-hidden="true"><img class="or-hg" src="img/fleurs-hg.png" alt=""><img class="f-bg" src="img/fleurs-bg.png" alt=""></div>
+  <div class="volet volet-d" aria-hidden="true"><img class="f-hd" src="img/fleurs-hd.png" alt=""><img class="or-bd" src="img/fleurs-bd.png" alt=""></div>
+  <canvas id="petalesOuv" aria-hidden="true"></canvas>
+  <div class="ouv-contenu">
+    <p class="ouv-texte" data-t="ouvTexte"></p>
+    <button type="button" class="sceau" id="ouvrir" data-a="ouvrir"><span class="cire" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" class="bord"/><circle cx="60" cy="60" r="46"/><circle cx="60" cy="60" r="42" class="perles"/></svg><span class="mono"><i class="m-mono"></i></span></span></button>
+    <p class="ouv-aide" data-t="ouvrir" aria-hidden="true"></p>
+  </div>
+</div>
+
+<main id="contenu">
+  <section class="hero" id="accueil">
+    <canvas id="poussiere" aria-hidden="true"></canvas>
+    <img class="coin hd" src="img/fleurs-hd.png" alt=""><img class="coin bg" src="img/fleurs-bg.png" alt="">
+    <img class="coin hg" src="img/fleurs-hg.png" alt=""><img class="coin bd" src="img/fleurs-bd.png" alt="">
+    <div class="hero-in">
+      <p class="logo" aria-hidden="true"><i></i></p>
+      <p class="bsd"><img src="img/he-bsd.png" width="600" height="168" alt="בעזהי״ת" lang="he"></p>
+      <p class="intro" data-t="heroIntro"></p>
+      <h1><span class="noms-fr"><img src="img/noms.png" width="1800" height="186" alt="Dovi &amp; Hanni"></span><span class="noms-he" lang="he"><img src="img/he-hatan.png" width="361" height="122" alt="דובער"><img class="et" src="img/et.png" width="269" height="193" alt="ו"><img src="img/he-kalla.png" width="918" height="159" alt="חנה פרלה דינה"></span></h1>
+      <p class="date"><span data-t="date"></span></p>
+      <p class="date2" data-t="date2"></p>
+      <dl class="compte" id="compte" dir="ltr"><div><dd data-c="j">–</dd><dt data-t="jours"></dt></div><div><dd data-c="h">–</dd><dt data-t="heures"></dt></div><div><dd data-c="m">–</dd><dt data-t="minutes"></dt></div><div><dd data-c="s">–</dd><dt data-t="secondes"></dt></div></dl>
+    </div>
+    <a class="suite" href="#carte" data-a="voirCarte"><span></span></a>
+  </section>
+
+  <section class="carte-sec" id="carte">
+    <p class="sur-titre ap" data-t="carteSur"></p>
+    <h2 class="ap"><span class="lfr" data-t="carteTitre"></span><img class="lhe titre" src="img/he-titre.png" width="944" height="130" alt="בשמחה וטוב לבב" lang="he"></h2>
+    <div class="scene"><div class="livret" id="livret">
+      <button type="button" class="page page-fr" data-page="fr"><img src="img/carte-fr.jpg" srcset="img/carte-fr.jpg 1500w, img/carte-fr-hd.jpg 2600w" sizes="(max-width:720px) 92vw, 560px" width="1500" height="2128" decoding="async" alt="" data-alt="altFr"></button>
+      <button type="button" class="page page-he" data-page="he"><img src="img/carte-he.jpg" srcset="img/carte-he.jpg 1500w, img/carte-he-hd.jpg 2600w" sizes="(max-width:720px) 92vw, 560px" width="1500" height="2128" decoding="async" alt="" data-alt="altHe"></button>
+    </div></div>
+  </section>
+
+  <section class="infos" id="programme">
+    <div class="feuille arche ap">
+      <p class="sur-titre" data-t="progSur"></p>
+      <h2><span data-t="date"></span></h2>
+      <p class="sous" data-t="date2"></p>
+      <ul class="lignes">
+        <li><h3><span class="lfr" data-t="h1"></span><img class="lhe mot kp" src="img/he-kp.png" width="588" height="152" alt="קבלת פנים" lang="he"></h3><time datetime="2027-01-20T17:30+01:00" data-t="t1"></time></li>
+        <li><h3><span class="lfr" data-t="h2"></span><img class="lhe mot houpa" src="img/he-houpa.png" width="316" height="111" alt="החופה" lang="he"></h3><time datetime="2027-01-20T18:30+01:00" data-t="t2"></time></li>
+        <li><h3><span class="lfr" data-t="h3"></span><img class="lhe mot seouda" src="img/he-seouda.png" width="409" height="104" alt="הסעודה" lang="he"></h3><time datetime="2027-01-20T20:30+01:00" data-t="t3"></time></li>
+      </ul>
+      <h3 class="salle" data-t="lieu"></h3>
+      <address dir="ltr" data-adresse>51-57 Rue de Courcelles, 75008 Paris</address>
+      <div class="boutons">
+        <a class="b1" target="_blank" rel="noopener noreferrer" data-waze href="https://waze.com/ul?q=51-57%20Rue%20de%20Courcelles%2075008%20Paris&amp;navigate=yes" data-t="waze"></a>
+        <a class="b2" data-ics href="mariage.ics" download="mariage-dovi-hanni.ics" data-t="calendrier"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="rsvp" id="reponse">
+    <img class="coin hd" src="img/fleurs-hd.png" alt=""><img class="coin bg" src="img/fleurs-bg.png" alt="">
+    <div class="feuille arche ap">
+      <div id="blocForm">
+        <p class="sur-titre" data-t="rsvpSur"></p>
+        <h2 data-t="rsvpTitre"></h2>
+        <p class="intro-form" data-t="rsvpSous"></p>
+        <form id="form" novalidate>
+          <div class="deux-champs">
+            <div><label class="q" for="prenom" data-t="prenom"></label><input id="prenom" type="text" required data-p="phPrenom" autocomplete="given-name" maxlength="50" aria-describedby="errPrenom"><p class="err" id="errPrenom"></p></div>
+            <div><label class="q" for="nom" data-t="nom"></label><input id="nom" type="text" required data-p="phNom" autocomplete="family-name" maxlength="50" aria-describedby="errNom"><p class="err" id="errNom"></p></div>
+          </div>
+          <fieldset><legend class="q" data-t="famille"></legend>
+            <div class="seg2"><label><input type="radio" name="famille" value="zaetz"><span data-t="famA"></span></label><label><input type="radio" name="famille" value="ladayov"><span data-t="famB"></span></label></div>
+            <p class="err" id="errFamille"></p></fieldset>
+          <fieldset><legend class="q" data-t="presence"></legend>
+            <div class="seg2"><label><input type="radio" name="presence" value="oui"><span data-t="oui"></span></label><label><input type="radio" name="presence" value="non"><span data-t="non"></span></label></div>
+            <p class="err" id="errPresence"></p></fieldset>
+          <div class="pli on" id="pliNombre"><div><fieldset><legend class="q" data-t="nombre"></legend>
+            <p class="aide-form" data-t="nombreAide"></p>
+            <div class="compteurs">
+              <div class="pas"><label for="hommes" data-t="hommes"></label><div dir="ltr"><button type="button" data-moins="hommes">−</button><input id="hommes" type="text" inputmode="numeric" value="0" maxlength="2" autocomplete="off"><button type="button" data-plus="hommes">+</button></div></div>
+              <div class="pas"><label for="femmes" data-t="femmes"></label><div dir="ltr"><button type="button" data-moins="femmes">−</button><input id="femmes" type="text" inputmode="numeric" value="0" maxlength="2" autocomplete="off"><button type="button" data-plus="femmes">+</button></div></div>
+              <div class="pas"><label for="enfants" data-t="enfants"></label><div dir="ltr"><button type="button" data-moins="enfants">−</button><input id="enfants" type="text" inputmode="numeric" value="0" maxlength="2" autocomplete="off"><button type="button" data-plus="enfants">+</button></div></div>
+            </div>
+            <p class="total" aria-live="polite"><span data-t="total"></span> <b id="total">0</b></p><p class="err" id="errNombre"></p></fieldset></div></div>
+          <label class="q" for="message" data-t="message"></label>
+          <textarea id="message" data-p="phMessage" rows="4" maxlength="1000"></textarea>
+          <div class="piege" aria-hidden="true"><label>Site web<input id="site" type="text" tabindex="-1" autocomplete="off"></label></div>
+          <p class="err general" id="errGen" role="alert"></p>
+          <button type="submit" class="envoyer" id="envoyer"><span data-t="envoyer"></span></button>
+        </form>
+      </div>
+      <div id="clos" hidden><h2 data-t="closTitre"></h2><p data-t="closTxt"></p></div>
+      <div id="deja" hidden><h2 id="dejaTitre"></h2><p id="dejaTxt"></p><button type="button" class="lien" id="modifier" data-t="modifier"></button></div>
+    </div>
+  </section>
+
+  <footer>
+    <p class="voeu ap" data-t="voeu"></p>
+    <div class="familles ap"><p><b data-t="fam1"></b><span data-t="ville1"></span></p><p><b data-t="fam2"></b><span data-t="ville2"></span></p></div>
+    <div class="familles-pensee ap"><h3 data-t="penseeTitre"></h3><ul id="pensee"></ul></div>
+  </footer>
+</main>
+<section id="merci" hidden tabindex="-1">
+  <img class="coin hd" src="img/fleurs-hd.png" alt=""><img class="coin bg" src="img/fleurs-bg.png" alt=""><img class="coin hg" src="img/fleurs-hg.png" alt=""><img class="coin bd" src="img/fleurs-bd.png" alt="">
+  <div class="merci-in">
+    <svg class="sceau-ok" viewBox="0 0 100 100" aria-hidden="true"><circle pathLength="1" cx="50" cy="50" r="44"/><path pathLength="1" d="M30 52l14 14 27-31"/></svg>
+    <h2 id="merciTitre"></h2><p id="merciTxt"></p><p class="recap" id="recap"></p>
+    <div id="merciActions"><p class="salle2"><b data-t="lieu"></b><span dir="ltr" data-adresse>51-57 Rue de Courcelles, 75008 Paris</span></p><div class="actions">
+          <a target="_blank" rel="noopener noreferrer" data-waze href="https://waze.com/ul?q=51-57%20Rue%20de%20Courcelles%2075008%20Paris&amp;navigate=yes"><i class="app-waze"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M37 11 11 22.5l11.2 3.3L25.5 37z" fill="#fff"/></svg></i><span>Waze</span></a>
+          <a target="_blank" rel="noopener noreferrer" data-maps href="https://www.google.com/maps/search/?api=1&amp;query=51-57+Rue+de+Courcelles+75008+Paris"><i class="app-maps"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6c-7 0-12.5 5.4-12.5 12.2C11.5 27.3 24 41 24 41s12.5-13.7 12.5-22.8C36.5 11.4 31 6 24 6z" fill="#e8453c"/><circle cx="24" cy="18.2" r="4.6" fill="#fff"/></svg></i><span>Maps</span></a>
+          <a data-ics href="mariage.ics" download="mariage-dovi-hanni.ics"><i class="app-cal"><svg viewBox="0 0 48 48" aria-hidden="true"><text x="24" y="15.5" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#ec3d35" data-jour>Mer.</text><text x="24" y="40" text-anchor="middle" font-family="-apple-system,Helvetica Neue,Helvetica,Arial,sans-serif" font-size="25" font-weight="300" fill="#111">20</text></svg></i><span data-t="agenda"></span></a>
+        </div></div>
+    <div class="retours"><button type="button" class="lien" id="retour" data-t="retour"></button><button type="button" class="lien" id="modifier2" data-t="modifier"></button></div>
+  </div>
+</section>
+<canvas id="confettis" aria-hidden="true"></canvas>
+
+<dialog id="zoom" dir="ltr"><div class="zoom-in" id="zoomIn"><img id="zoomImg" alt="" draggable="false"></div><button type="button" class="rond" id="fermerZoom" data-a="fermer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></dialog>
+<noscript><p class="nojs">Dovi &amp; Hanni — mercredi 20 janvier 2027, 17h30. Les Salons du Collectionneur, 51-57 rue de Courcelles, 75008 Paris. Activez JavaScript pour répondre.</p></noscript>
+</body>
+</html>
