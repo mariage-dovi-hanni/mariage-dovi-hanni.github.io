@@ -6,7 +6,7 @@ fr: { ouvTexte:'Une invitation vous attend', ouvrir:'Touchez le sceau pour ouvri
  heroIntro:"Les familles Zaetz et Ladayov remercient Hachem d’avoir la joie de vous convier au mariage de leurs enfants", date:'Mercredi 20 janvier 2027', date2:'12 Chevat 5787', jours:'jours', heures:'heures', minutes:'minutes', secondes:'secondes', voirCarte:'Voir la carte',
  carteTitre:'Avec joie et émotion', altFr:'Carte d’invitation en français : mariage de Dovi et Hanni, mercredi 12 Chevat 5787, 20 janvier 2027, Kabalat Panim à 17h30, Houppa à 18h30, réception à 20h30, Les Salons du Collectionneur, 51-57 rue de Courcelles, Paris. Agrandir', altHe:'Carte d’invitation en hébreu. Agrandir',
  progTitre:'Le programme', t1:'17h30', h1:'Kabalat Panim', t2:'18h30', h2:'Houppa', t3:'20h30', h3:'Réception', lieu:'Les Salons du Collectionneur', agenda:'Agenda', jourCourt:'Mer.', waze:'Itinéraire Waze', calendrier:'Ajouter au calendrier',
- rsvpTitre:'Serez-vous des nôtres ?', prenom:'Prénom', nom:'Nom', carteSur:'L’invitation', progSur:'Le jour J', rsvpSur:'Votre réponse', rsvpSous:'Merci de confirmer votre présence.', famille:'Invité(e) par la famille', famA:'Zaetz', famB:'Ladayov', presence:'Serez-vous présent(e) ?', oui:'Oui, avec joie', non:'Non, je ne pourrai pas', nombre:'Nombre de personnes', nombreAide:'Vous compris.', hommes:'Hommes', femmes:'Femmes', enfants:'Enfants', total:'Total :', phPrenom:'Yossef', phNom:'Cohen', phMessage:'Mazal Tov !', message:'Un mot pour les mariés (facultatif)', envoyer:'Envoyer ma réponse', envoi:'Envoi en cours…',
+ rsvpTitre:'Serez-vous des nôtres ?', prenom:'Prénom', nom:'Nom', carteSur:'L’invitation', progSur:'Le jour J', rsvpSur:'Votre réponse', rsvpSous:'Merci de confirmer votre présence.', famille:'Invité(e) par la famille', famA:'Zaetz', famB:'Ladayov', presence:'Serez-vous présent(e) ?', oui:'Oui, avec joie', non:'Non, je ne pourrai pas', nombre:'Nombre de personnes', nombreAide:'Vous compris.', nbLigne:'Personnes', hommes:'Hommes', femmes:'Femmes', enfants:'Enfants', total:'Total :', phPrenom:'Yossef', phNom:'Cohen', phMessage:'Mazal Tov !', message:'Un mot pour les mariés (facultatif)', envoyer:'Envoyer ma réponse', envoi:'Envoi en cours…',
  errPrenom:'Indiquez votre prénom.', errNom:'Indiquez votre nom.', errFamille:'Choisissez la famille qui vous invite.', errPresence:'Choisissez oui ou non.', errNombre:'Indiquez combien de personnes viendront.', errEnvoi:'La réponse n’est pas partie. Vérifiez votre connexion et réessayez : rien de ce que vous avez écrit n’est perdu.', errConfig:'Les réponses ne sont pas encore ouvertes. Revenez bientôt.', demo:'Mode aperçu : cette réponse n’a pas été enregistrée.',
  merciOui:'Merci, à très bientôt !', merciOuiTxt:'Votre présence est bien notée. Nous avons hâte de partager ce jour avec vous.', merciNon:'Merci pour votre réponse', merciNonTxt:'Vous serez avec nous par la pensée.', modifier:'Modifier ma réponse', retour:'Revoir l’invitation', dejaTitre:'Merci', dejaNon:'Votre réponse est bien notée. Vous serez avec nous par la pensée.', personne:'personne', personnes:'personnes',
  son1:'Activer la musique', son0:'Couper la musique', sonErr:'La musique n’a pas pu se charger.',
@@ -16,7 +16,7 @@ en: { ouvTexte:'An invitation awaits you', ouvrir:'Tap the seal to open',
  heroIntro:'With heartfelt gratitude to Hashem, the Zaetz and Ladayov families have the joy of inviting you to the wedding of their children', date:'Wednesday, January 20, 2027', date2:'12 Shevat 5787', jours:'days', heures:'hours', minutes:'minutes', secondes:'seconds', voirCarte:'View the invitation',
  carteTitre:'With joy and gratitude', altFr:'English invitation card: wedding of Dovi and Hanni, Wednesday 12 Shevat 5787, January 20, 2027, Kabalas Ponim at 5:30 PM, Chuppah at 6:30 PM followed by the reception, Les Salons du Collectionneur, 51–57 Rue de Courcelles, Paris. Enlarge', altHe:'Hebrew invitation card. Enlarge',
  progTitre:'The schedule', t1:'5:30 PM', h1:'Kabalas Ponim', t2:'6:30 PM', h2:'Chuppah', t3:'8:30 PM', h3:'Reception', lieu:'Les Salons du Collectionneur', agenda:'Calendar', jourCourt:'Wed', waze:'Directions in Waze', calendrier:'Add to calendar',
- rsvpTitre:'Will you join us?', prenom:'First name', nom:'Last name', carteSur:'The invitation', progSur:'The big day', rsvpSur:'Your reply', rsvpSous:'Kindly let us know if you will attend.', famille:'Invited by the family', famA:'Zaetz', famB:'Ladayov', presence:'Will you attend?', oui:'Yes, with joy', non:'No, I won’t be able to', nombre:'Number of guests', nombreAide:'Including yourself.', hommes:'Men', femmes:'Women', enfants:'Children', total:'Total:', phPrenom:'Moshe', phNom:'Levy', phMessage:'Mazal Tov!', message:'A few words for the couple (optional)', envoyer:'Send my reply', envoi:'Sending…',
+ rsvpTitre:'Will you join us?', prenom:'First name', nom:'Last name', carteSur:'The invitation', progSur:'The big day', rsvpSur:'Your reply', rsvpSous:'Kindly let us know if you will attend.', famille:'Invited by the family', famA:'Zaetz', famB:'Ladayov', presence:'Will you attend?', oui:'Yes, with joy', non:'No, I won’t be able to', nombre:'Number of guests', nombreAide:'Including yourself.', nbLigne:'Guests', hommes:'Men', femmes:'Women', enfants:'Children', total:'Total:', phPrenom:'Moshe', phNom:'Levy', phMessage:'Mazal Tov!', message:'A few words for the couple (optional)', envoyer:'Send my reply', envoi:'Sending…',
  errPrenom:'Please enter your first name.', errNom:'Please enter your last name.', errFamille:'Please choose the family inviting you.', errPresence:'Please choose yes or no.', errNombre:'Please tell us how many people will come.', errEnvoi:'Your reply was not sent. Check your connection and try again: nothing you wrote is lost.', errConfig:'Replies are not open yet. Please come back soon.', demo:'Preview mode: this reply was not saved.',
  merciOui:'Thank you, see you soon!', merciOuiTxt:'Your attendance is noted. We look forward to celebrating with you.', merciNon:'Thank you for your reply', merciNonTxt:'You will be with us in spirit.', modifier:'Change my reply', retour:'Back to the invitation', dejaTitre:'Thank you', dejaNon:'Your reply is noted. You will be with us in spirit.', personne:'person', personnes:'people',
  son1:'Turn the music on', son0:'Turn the music off', sonErr:'The music could not load.',
@@ -26,7 +26,7 @@ he: { ouvTexte:'הזמנה מחכה לכם', ouvrir:'געו בחותם לפתי�
  heroIntro:'אנו מודים לד׳ על כל הטוב אשר גמלנו, ובחסדו הגדול זיכנו בנשואי צאצאינו', date:'יום רביעי\nי״ב שבט ה׳תשפ״ז\n20 בינואר 2027', date2:'', jours:'ימים', heures:'שעות', minutes:'דקות', secondes:'שניות', voirCarte:'לצפייה בהזמנה',
  carteTitre:'בשמחה וטוב לבב', altFr:'ההזמנה בצרפתית. הגדלה', altHe:'ההזמנה בעברית: חתונת דובער וחנה פרלה דינה, יום רביעי י״ב שבט, קבלת פנים 17:30, חופה 18:30, Les Salons du Collectionneur, פריז. הגדלה',
  progTitre:'סדר האירוע', t1:'17:30', h1:'קבלת פנים', t2:'18:30', h2:'חופה', t3:'20:30', h3:'הסעודה', lieu:'Les Salons du Collectionneur', agenda:'יומן', jourCourt:'רביעי', waze:'ניווט ב־Waze', calendrier:'הוספה ליומן',
- rsvpTitre:'בואו לשמוח איתנו!', prenom:'שם פרטי', nom:'שם משפחה', carteSur:'ההזמנה', progSur:'היום הגדול', rsvpSur:'אישור הגעה', rsvpSous:'נשמח לדעת אם תגיעו.', famille:'הוזמנתם על ידי משפחת', famA:'זייץ', famB:'לדיוב', presence:'האם תגיעו?', oui:'כן, בשמחה', non:'לצערנו לא נוכל', nombre:'מספר אנשים', nombreAide:'כולל אתכם.', hommes:'גברים', femmes:'נשים', enfants:'ילדים', total:'סה״כ:', phPrenom:'שם פרטי', phNom:'שם משפחה', phMessage:'מזל טוב!', message:'כמה מילים לחתן ולכלה (לא חובה)', envoyer:'שלחו לנו תשובה', envoi:'שולח…',
+ rsvpTitre:'בואו לשמוח איתנו!', prenom:'שם פרטי', nom:'שם משפחה', carteSur:'ההזמנה', progSur:'היום הגדול', rsvpSur:'אישור הגעה', rsvpSous:'נשמח לדעת אם תגיעו.', famille:'הוזמנתם על ידי משפחת', famA:'זייץ', famB:'לדיוב', presence:'האם תגיעו?', oui:'כן, בשמחה', non:'לצערנו לא נוכל', nombre:'מספר אנשים', nombreAide:'כולל אתכם.', nbLigne:'אנשים', hommes:'גברים', femmes:'נשים', enfants:'ילדים', total:'סה״כ:', phPrenom:'שם פרטי', phNom:'שם משפחה', phMessage:'מזל טוב!', message:'כמה מילים לחתן ולכלה (לא חובה)', envoyer:'שלחו לנו תשובה', envoi:'שולח…',
  errPrenom:'נא לכתוב שם פרטי.', errNom:'נא לכתוב שם משפחה.', errFamille:'נא לבחור משפחה.', errPresence:'נא לבחור כן או לא.', errNombre:'נא לציין כמה אנשים יגיעו.', errEnvoi:'התשובה לא נשלחה. בדקו את החיבור ונסו שוב, מה שכתבתם נשמר.', errConfig:'אישורי ההגעה עדיין לא נפתחו. נסו שוב בקרוב.', demo:'מצב תצוגה: התשובה לא נשמרה.',
  merciOui:'תודה, נתראה בשמחה!', merciOuiTxt:'הגעתכם נרשמה. אנו מצפים לשמוח יחד אתכם.', merciNon:'תודה על תשובתכם', merciNonTxt:'תהיו איתנו בלב.', modifier:'שינוי התשובה', retour:'חזרה להזמנה', dejaTitre:'תודה', dejaNon:'קיבלנו את תשובתכם. תהיו איתנו בלב.', personne:'אדם אחד', personnes:'אנשים',
  son1:'הפעלת המוזיקה', son0:'השתקת המוזיקה', sonErr:'לא ניתן היה לטעון את המוזיקה.',
@@ -76,7 +76,7 @@ function langue(l){
   if (pf.dataset.page !== pl) { pf.dataset.page = pl; pi.srcset = `img/carte-${pl}.jpg 1500w, img/carte-${pl}-hd.jpg 2600w`; pi.src = `img/carte-${pl}.jpg`; }
   $('pensee').replaceChildren(...t('pensee').map(x => { const li = document.createElement('li'); li.textContent = x; return li; }));
   document.querySelectorAll('[data-jour]').forEach(e => e.textContent = t('jourCourt'));
-  ['errPrenom','errNom','errFamille','errPresence','errNombre','errGen'].forEach(i => $(i).textContent = '');
+  ['errPrenom','errNom','errPresence','errNombre','errGen'].forEach(i => $(i).textContent = '');
   if (dernier) affiche(); $('clos').hidden = !ferme; if (ferme) { $('blocForm').hidden = true; $('deja').hidden = true; } else if (!dernier) $('blocForm').hidden = false; etatSon(); $('bulle').hidden = true;
 }
 document.querySelectorAll('[data-langue]').forEach(b => b.onclick = () => langue(b.dataset.langue));
@@ -191,15 +191,15 @@ function ciel(c, n0, petales){
 function poussiere(){ ciel($('poussiere'), 54, 0); }
 
 /* ---- Réponse ---- */
-const F = $('form'), QUI = ['hommes','femmes','enfants']; let dernier = null, enCours = false;
+const F = $('form'), QUI = ['personnes']; let dernier = null, enCours = false;
 const hasard = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2,'0')).join('');
 let id = store.get('reponseId'); if (!/^[0-9a-f]{32}$/.test(id || '')) { id = hasard(); store.set('reponseId', id); }
 const nb = k => /^\d{1,2}$/.test($(k).value.trim()) ? +$(k).value : 0, total = () => QUI.reduce((a, k) => a + nb(k), 0);
-function regle(k, v){ $(k).value = Math.max(0, Math.min(20, v || 0)); bornes(); }
-function bornes(){ for (const k of QUI) { document.querySelector(`[data-moins=${k}]`).disabled = nb(k) <= 0; document.querySelector(`[data-plus=${k}]`).disabled = nb(k) >= 20; } $('total').textContent = total(); if (total()) $('errNombre').textContent = ''; }
+function regle(k, v){ $(k).value = Math.max(0, Math.min(30, v || 0)); bornes(); }
+function bornes(){ for (const k of QUI) { document.querySelector(`[data-moins=${k}]`).disabled = nb(k) <= 0; document.querySelector(`[data-plus=${k}]`).disabled = nb(k) >= 30; } if (total()) $('errNombre').textContent = ''; }
 for (const k of QUI) { document.querySelector(`[data-moins=${k}]`).onclick = () => regle(k, nb(k)-1); document.querySelector(`[data-plus=${k}]`).onclick = () => regle(k, nb(k)+1); $(k).oninput = bornes; $(k).onfocus = e => e.target.select(); $(k).onblur = () => regle(k, nb(k)); }
 bornes();
-F.addEventListener('change', e => { if (e.target.name === 'famille') $('errFamille').textContent = ''; if (e.target.name === 'presence') { $('pliNombre').classList.toggle('on', e.target.value !== 'non'); $('errPresence').textContent = ''; } });
+F.addEventListener('change', e => { if (e.target.name === 'presence') { $('pliNombre').classList.toggle('on', e.target.value !== 'non'); $('errPresence').textContent = ''; } });
 for (const [c, e] of [['prenom','errPrenom'],['nom','errNom']]) $(c).oninput = () => { $(e).textContent = ''; $(c).removeAttribute('aria-invalid'); };
 async function envoie(d){
   for (let i = 0; i < 6; i++) { // jusqu'à ~1 min 30 de nouvelles tentatives si le serveur est très demandé
@@ -214,13 +214,13 @@ async function envoie(d){
 }
 F.addEventListener('submit', async e => {
   e.preventDefault(); if (enCours) return; $('errGen').textContent = '';
-  const v = { prenom:$('prenom').value.trim(), nom:$('nom').value.trim(), famille:F.elements.famille.value, presence:F.elements.presence.value };
+  const v = { prenom:$('prenom').value.trim(), nom:$('nom').value.trim(), presence:F.elements.presence.value };
   let premier = null;
-  for (const [c, e] of [['prenom','errPrenom'],['nom','errNom'],['famille','errFamille'],['presence','errPresence']]) {
+  for (const [c, e] of [['prenom','errPrenom'],['nom','errNom'],['presence','errPresence']]) {
     $(e).textContent = v[c] ? '' : t(e);
     if (!v[c]) { const el = $(c) || F.querySelector(`[name=${c}]`); if (el.type === 'text') el.setAttribute('aria-invalid','true'); premier = premier || el; }
   }
-  if (v.presence === 'oui' && !total()) { $('errNombre').textContent = t('errNombre'); premier = premier || document.querySelector('[data-plus=hommes]'); } else $('errNombre').textContent = '';
+  if (v.presence === 'oui' && !total()) { $('errNombre').textContent = t('errNombre'); premier = premier || document.querySelector('[data-plus=personnes]'); } else $('errNombre').textContent = '';
   if (premier) { premier.focus(); return; }
   const d = { id, ...v, message:$('message').value.trim(), langue:L, site:$('site').value };
   for (const k of QUI) d[k] = v.presence === 'oui' ? nb(k) : 0;
@@ -230,7 +230,7 @@ F.addEventListener('submit', async e => {
   const ok = C.endpoint ? await envoie(d) : true;
   enCours = false; $('envoyer').disabled = false; $('envoyer').firstChild.textContent = t('envoyer');
   if (!ok) { $('errGen').textContent = t('errEnvoi'); return; }
-  dernier = { ...v, message:d.message, hommes:d.hommes, femmes:d.femmes, enfants:d.enfants };
+  dernier = { ...v, message:d.message, personnes:d.personnes };
   store.set('reponse', JSON.stringify(dernier)); affiche(); ouvreMerci(); if (v.presence === 'oui') confettis();
 });
 const compteur = r => { const n = QUI.reduce((a, k) => a + (+r[k] || 0), 0); return L === 'he' && n === 1 ? t('personne') : `${n} ${t(n > 1 ? 'personnes' : 'personne')}`; };
@@ -259,7 +259,7 @@ try {
   const r = C.endpoint && JSON.parse(store.get('reponse'));
   if (r && (r.presence === 'oui' || r.presence === 'non')) {
     $('prenom').value = r.prenom || ''; $('nom').value = r.nom || ''; $('message').value = r.message || '';
-    for (const c of ['famille','presence']) { const el = F.querySelector(`[name=${c}][value="${r[c]}"]`); if (el) el.checked = true; }
+    for (const c of ['presence']) { const el = F.querySelector(`[name=${c}][value="${r[c]}"]`); if (el) el.checked = true; }
     $('pliNombre').classList.toggle('on', r.presence !== 'non'); for (const k of QUI) regle(k, +r[k]); dernier = r;
   }
 } catch {}

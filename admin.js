@@ -42,9 +42,8 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && je
 const nom = r => (r.prenom + ' ' + r.nom).trim(), somme = (k, f = () => true) => R.filter(f).reduce((a, r) => a + r[k], 0), pl = (n, m) => `${n} ${m}${n > 1 ? 's' : ''}`;
 function doubles(){ const v = new Map(); R.forEach(r => v.set(nom(r).toLowerCase(), (v.get(nom(r).toLowerCase()) || 0) + 1)); return R.filter(r => v.get(nom(r).toLowerCase()) > 1); }
 function accueil(){
-  const n = somme('nombre'), o = somme('nombre', r => r.famille === 'Zaetz'), c = somme('nombre', r => r.famille === 'Ladayov'), d = doubles().length;
-  $('nTotal').textContent = n; $('nTotalTxt').textContent = n > 1 ? 'personnes attendues' : 'personne attendue'; $('nH').textContent = somme('hommes'); $('nF').textContent = somme('femmes'); $('nE').textContent = somme('enfants');
-  $('nO').textContent = pl(o, 'personne'); $('nC').textContent = pl(c, 'personne'); $('jO').style.width = (n ? o / n * 100 : 0) + '%'; $('jC').style.width = (n ? c / n * 100 : 0) + '%';
+  const n = somme('nombre'), d = doubles().length;
+  $('nTotal').textContent = n; $('nTotalTxt').textContent = n > 1 ? 'personnes attendues' : 'personne attendue';
   $('nOui').textContent = pl(R.filter(r => r.presence === 'oui').length, 'réponse'); $('nNon').textContent = pl(R.filter(r => r.presence === 'non').length, 'réponse'); $('ligneDouble').hidden = !d; $('nDouble').textContent = d;
   const m = R.filter(r => r.message).slice(0, 5);
   $('messages').replaceChildren(...(m.length ? m.map(r => { const b = el('b', '', nom(r)), p = el('p', '', r.message); b.dir = p.dir = 'auto'; return el('div', '', null, b, p); }) : [el('div', 'vide', 'Aucun message pour le moment.')]));
@@ -52,23 +51,23 @@ function accueil(){
 document.querySelectorAll('[data-filtre]').forEach(b => b.onclick = () => { filtre = b.dataset.filtre; $('q').value = ''; invites(); vue('invites'); });
 
 /* Invités */
-const FILTRES = { '':'Tous', oui:'Viennent', non:'Ne viennent pas', Zaetz:'Famille Zaetz', Ladayov:'Famille Ladayov', double:'En double' };
+const FILTRES = { '':'Tous', oui:'Viennent', non:'Ne viennent pas', double:'En double' };
 function invites(){
   const dd = doubles(); if (filtre === 'double' && !dd.length) filtre = '';
   $('puces').replaceChildren(...Object.entries(FILTRES).filter(([k]) => k !== 'double' || dd.length).map(([k, x]) => { const b = el('button', '', x); b.setAttribute('aria-pressed', filtre === k); b.onclick = () => { filtre = k; invites(); }; return b; }));
   const q = $('q').value.trim().toLowerCase(), l = R.filter(r => (filtre === '' || r.presence === filtre || r.famille === filtre || (filtre === 'double' && dd.includes(r))) && nom(r).toLowerCase().includes(q));
   $('compteur').textContent = `${pl(l.length, 'réponse')}, ${pl(l.reduce((a, r) => a + r.nombre, 0), 'personne')}`;
   $('liste').replaceChildren(...(l.length ? l.map(r => {
-    const t = el('span', '', null, el('bdi', '', nom(r))); t.append(el('small', '', `Famille ${r.famille}` + (r.message ? ' · a laissé un message' : '')));
+    const t = el('span', '', null, el('bdi', '', nom(r))); t.append(el('small', '', [r.famille && `Famille ${r.famille}`, r.message && 'a laissé un message'].filter(Boolean).join(' · ') || (r.presence === 'oui' ? pl(r.nombre, 'personne') : 'Ne vient pas')));
     const b = el('button', '', null, t, el('span', 'badge' + (r.presence === 'non' ? ' non' : ''), r.presence === 'oui' ? r.nombre : 'Non')); b.setAttribute('aria-label', `${nom(r)}, ${r.presence === 'oui' ? pl(r.nombre, 'personne') : 'ne vient pas'}`); b.onclick = () => fiche(r); return b;
   }) : [el('div', 'vide-ligne', R.length ? 'Aucun résultat' : 'Aucune réponse pour le moment')]));
 }
 $('q').oninput = invites; $('ajouter').onclick = () => fiche(null);
 const cell = v => { v = String(v); if (/^\s*[=+\-@]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
 $('csv').onclick = () => {
-  const oui = R.filter(r => r.presence === 'oui'), fam = f => somme('nombre', r => r.famille === f);
-  const totaux = [['TOTAL DES PERSONNES', somme('nombre')], [], ['Hommes', somme('hommes')], ['Femmes', somme('femmes')], ['Enfants', somme('enfants')], [], ['Famille Zaetz', fam('Zaetz')], ['Famille Ladayov', fam('Ladayov')], [], ['Réponses oui', oui.length], ['Réponses non', R.length - oui.length], [], []];
-  const liste = [['Date','Prénom','Nom','Famille','Présence','Personnes','Hommes','Femmes','Enfants','Message'], ...R.map(r => [new Date(r.date).toLocaleString('fr-FR'), r.prenom, r.nom, r.famille, r.presence === 'oui' ? 'Oui' : 'Non', r.nombre, r.hommes, r.femmes, r.enfants, r.message])];
+  const oui = R.filter(r => r.presence === 'oui');
+  const totaux = [['TOTAL DES PERSONNES', somme('nombre')], [], ['Réponses oui', oui.length], ['Réponses non', R.length - oui.length], [], []];
+  const liste = [['Date','Prénom','Nom','Présence','Personnes','Message'], ...R.map(r => [new Date(r.date).toLocaleString('fr-FR'), r.prenom, r.nom, r.presence === 'oui' ? 'Oui' : 'Non', r.nombre, r.message])];
   const c = String.fromCharCode(65279) + [...totaux, ...liste].map(l => l.map(cell).join(';')).join('\r\n');
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([c], { type:'text/csv' })); a.download = 'reponses-mariage.csv'; a.click();
 };
@@ -76,7 +75,7 @@ $('csv').onclick = () => {
 /* Feuille : un seul sujet à la fois */
 let valider = null;
 function champ(id, label, o = {}){
-  const i = document.createElement(o.lignes ? 'textarea' : 'input'); i.id = id; if (o.lignes) i.rows = o.lignes; else i.type = o.type || 'text'; if (o.max) i.maxLength = o.max; if (o.dir) i.dir = o.dir; if (o.auto) i.autocomplete = o.auto; if (o.min != null) { i.min = o.min; i.max = 20; i.inputMode = 'numeric'; } i.value = o.val == null ? '' : o.val; if (o.ph) i.placeholder = o.ph;
+  const i = document.createElement(o.lignes ? 'textarea' : 'input'); i.id = id; if (o.lignes) i.rows = o.lignes; else i.type = o.type || 'text'; if (o.max) i.maxLength = o.max; if (o.dir) i.dir = o.dir; if (o.auto) i.autocomplete = o.auto; if (o.min != null) { i.min = o.min; i.max = 30; i.inputMode = 'numeric'; } i.value = o.val == null ? '' : o.val; if (o.ph) i.placeholder = o.ph;
   const l = el('label', '', label); l.htmlFor = id; return el('div', '', null, l, i);
 }
 function choix(nomR, label, options, val){ const g = el('div', 'deuxchoix', null, ...options.map(([v, x]) => { const i = document.createElement('input'); i.type = 'radio'; i.name = nomR; i.value = v; i.checked = v === val; return el('label', '', null, i, el('span', '', x)); })); g.setAttribute('role', 'radiogroup'); g.setAttribute('aria-label', label); return el('div', '', null, el('label', '', label), g); }
@@ -87,19 +86,19 @@ async function lancer(f){ $('ffErr').textContent = ''; $('ffOk').disabled = true
 $('ff').onsubmit = e => { e.preventDefault(); if (valider) lancer(valider); };
 
 function fiche(r){
-  const v = r || { prenom:'', nom:'', famille:'Zaetz', presence:'oui', hommes:0, femmes:0, enfants:0, message:'' }, corps = [];
+  const v = r || { prenom:'', nom:'', presence:'oui', nombre:1, message:'' }, corps = [];
   if (r) corps.push(el('p', 'aide', 'Répondu le ' + new Date(r.date).toLocaleString('fr-FR', { dateStyle:'long', timeStyle:'short' })));
-  const n3 = el('div', 'col3', null, champ('f-hommes', 'Hommes', { type:'number', min:0, val:v.hommes }), champ('f-femmes', 'Femmes', { type:'number', min:0, val:v.femmes }), champ('f-enfants', 'Enfants', { type:'number', min:0, val:v.enfants }));
+  const n3 = champ('f-personnes', 'Nombre de personnes', { type:'number', min:1, val:v.nombre || 1 });
   const pres = choix('presence', 'Présence', [['oui','Vient'],['non','Ne vient pas']], v.presence); pres.onchange = () => n3.hidden = coche('presence') === 'non'; n3.hidden = v.presence === 'non';
-  corps.push(champ('f-prenom', 'Prénom', { max:50, val:v.prenom }), champ('f-nom', 'Nom', { max:50, val:v.nom }), choix('famille', 'Famille', [['zaetz','Zaetz'],['ladayov','Ladayov']], v.famille.toLowerCase()), pres, n3, champ('f-message', 'Message', { lignes:3, max:1000, val:v.message }));
+  corps.push(champ('f-prenom', 'Prénom', { max:50, val:v.prenom }), champ('f-nom', 'Nom', { max:50, val:v.nom }), pres, n3, champ('f-message', 'Message', { lignes:3, max:1000, val:v.message }));
   for (const c of corps) { const i = c.querySelector && c.querySelector('#f-prenom,#f-nom,#f-message'); if (i) i.dir = 'auto'; }
   const bas = [];
   if (r) { const s = el('button', 'bouton rouge', 'Supprimer cette réponse'); s.type = 'button'; s.onclick = () => { if (!s.dataset.sur) { s.dataset.sur = 1; s.textContent = 'Toucher encore pour confirmer'; return; } lancer(async () => { R = (await api({ action:'supprimer', id:r.id })).reponses; tout(); }); }; bas.push(s); }
   feuille(r ? nom(r) : 'Nouvel invité', r ? 'Enregistrer' : 'Ajouter', corps, async () => {
-    const d = { prenom:$('f-prenom').value.trim(), nom:$('f-nom').value.trim(), famille:coche('famille'), presence:coche('presence'), message:$('f-message').value.trim(), langue:r ? r.langue : 'fr', site:'' };
-    for (const k of ['hommes','femmes','enfants']) d[k] = Math.max(0, Math.min(20, parseInt($('f-' + k).value, 10) || 0));
+    const d = { prenom:$('f-prenom').value.trim(), nom:$('f-nom').value.trim(), famille:(r && r.famille || '').toLowerCase(), presence:coche('presence'), message:$('f-message').value.trim(), langue:r ? r.langue : 'fr', site:'' };
+    d.personnes = Math.max(0, Math.min(30, parseInt($('f-personnes').value, 10) || 0));
     if (!d.prenom || !d.nom) stopper('Le prénom et le nom sont obligatoires.');
-    if (d.presence === 'oui' && !(d.hommes + d.femmes + d.enfants)) stopper('Indiquez combien de personnes viennent.');
+    if (d.presence === 'oui' && !d.personnes) stopper('Indiquez combien de personnes viennent.');
     d.id = r ? r.id : Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2, '0')).join('');
     R = (await api({ action:'enregistrer', id:r ? r.id : '', reponse:d })).reponses; tout();
   }, bas);

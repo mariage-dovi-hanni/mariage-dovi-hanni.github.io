@@ -44,7 +44,7 @@
   <canvas id="petalesOuv" aria-hidden="true"></canvas>
   <div class="ouv-contenu">
     <p class="ouv-texte" data-t="ouvTexte"></p>
-    <button type="button" class="sceau" id="ouvrir" data-a="ouvrir"><span class="cire" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" class="bord"/><circle cx="60" cy="60" r="46"/><circle cx="60" cy="60" r="42" class="perles"/></svg><span class="mono"><i class="m-mono"></i></span></span></button>
+    <button type="button" class="sceau" id="ouvrir" data-a="ouvrir"><span class="cire" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><linearGradient id="nacre" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".28" stop-color="#f2e4cb"/><stop offset=".52" stop-color="#f5dfe2"/><stop offset=".76" stop-color="#dfe9ee"/><stop offset="1" stop-color="#fbf4e8"/></linearGradient></defs><circle cx="60" cy="60" r="53" class="rebord"/><circle cx="60" cy="60" r="43" class="creux"/><circle cx="60" cy="60" r="45.4" class="ombre"/><circle cx="60" cy="60" r="43.6" class="anneau"/><circle cx="60" cy="60" r="41.8" class="lumiere"/></svg><span class="mono"><i class="m-mono"></i></span></span></button>
     <p class="ouv-aide" data-t="ouvrir" aria-hidden="true"></p>
   </div>
 </div>
@@ -67,8 +67,6 @@
   </section>
 
   <section class="carte-sec" id="carte">
-    <p class="sur-titre ap" data-t="carteSur"></p>
-    <h2 class="ap"><span class="lfr" data-t="carteTitre"></span><img class="lhe titre" src="img/he-titre.png" width="944" height="130" alt="בשמחה וטוב לבב" lang="he"></h2>
     <div class="scene"><div class="livret" id="livret">
       <button type="button" class="page page-fr" data-page="fr"><img src="img/carte-fr.jpg" srcset="img/carte-fr.jpg 1500w, img/carte-fr-hd.jpg 2600w" sizes="(max-width:720px) 92vw, 560px" width="1500" height="2128" decoding="async" alt="" data-alt="altFr"></button>
       <button type="button" class="page page-he" data-page="he"><img src="img/carte-he.jpg" srcset="img/carte-he.jpg 1500w, img/carte-he-hd.jpg 2600w" sizes="(max-width:720px) 92vw, 560px" width="1500" height="2128" decoding="async" alt="" data-alt="altHe"></button>
@@ -106,20 +104,15 @@
             <div><label class="q" for="prenom" data-t="prenom"></label><input id="prenom" type="text" required data-p="phPrenom" autocomplete="given-name" maxlength="50" aria-describedby="errPrenom"><p class="err" id="errPrenom"></p></div>
             <div><label class="q" for="nom" data-t="nom"></label><input id="nom" type="text" required data-p="phNom" autocomplete="family-name" maxlength="50" aria-describedby="errNom"><p class="err" id="errNom"></p></div>
           </div>
-          <fieldset><legend class="q" data-t="famille"></legend>
-            <div class="seg2"><label><input type="radio" name="famille" value="zaetz"><span data-t="famA"></span></label><label><input type="radio" name="famille" value="ladayov"><span data-t="famB"></span></label></div>
-            <p class="err" id="errFamille"></p></fieldset>
           <fieldset><legend class="q" data-t="presence"></legend>
             <div class="seg2"><label><input type="radio" name="presence" value="oui"><span data-t="oui"></span></label><label><input type="radio" name="presence" value="non"><span data-t="non"></span></label></div>
             <p class="err" id="errPresence"></p></fieldset>
           <div class="pli on" id="pliNombre"><div><fieldset><legend class="q" data-t="nombre"></legend>
             <p class="aide-form" data-t="nombreAide"></p>
             <div class="compteurs">
-              <div class="pas"><label for="hommes" data-t="hommes"></label><div dir="ltr"><button type="button" data-moins="hommes">−</button><input id="hommes" type="text" inputmode="numeric" value="0" maxlength="2" autocomplete="off"><button type="button" data-plus="hommes">+</button></div></div>
-              <div class="pas"><label for="femmes" data-t="femmes"></label><div dir="ltr"><button type="button" data-moins="femmes">−</button><input id="femmes" type="text" inputmode="numeric" value="0" maxlength="2" autocomplete="off"><button type="button" data-plus="femmes">+</button></div></div>
-              <div class="pas"><label for="enfants" data-t="enfants"></label><div dir="ltr"><button type="button" data-moins="enfants">−</button><input id="enfants" type="text" inputmode="numeric" value="0" maxlength="2" autocomplete="off"><button type="button" data-plus="enfants">+</button></div></div>
+              <div class="pas"><label for="personnes" data-t="nbLigne"></label><div dir="ltr"><button type="button" data-moins="personnes">−</button><input id="personnes" type="text" inputmode="numeric" value="0" maxlength="2" autocomplete="off"><button type="button" data-plus="personnes">+</button></div></div>
             </div>
-            <p class="total" aria-live="polite"><span data-t="total"></span> <b id="total">0</b></p><p class="err" id="errNombre"></p></fieldset></div></div>
+            <p class="err" id="errNombre"></p></fieldset></div></div>
           <label class="q" for="message" data-t="message"></label>
           <textarea id="message" data-p="phMessage" rows="4" maxlength="1000"></textarea>
           <div class="piege" aria-hidden="true"><label>Site web<input id="site" type="text" tabindex="-1" autocomplete="off"></label></div>
