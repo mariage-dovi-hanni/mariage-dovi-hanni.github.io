@@ -484,3 +484,4 @@ html[lang] footer .familles-pensee h3{font-family:var(--texte);font-size:1.3rem}
 .rabbi img{width:min(300px,72vw)}
 .rabbi blockquote{font-size:clamp(1.15rem,3.9vw,1.4rem)}
 .rabbi figcaption{font-size:1rem}
+html:not([lang=he]) .yechi{display:none}
