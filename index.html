@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" dir="ltr">
+<html lang="fr" dir="ltr" translate="no">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -54,10 +54,9 @@
     <canvas id="poussiere" aria-hidden="true"></canvas>
     <img class="coin hd" src="img/fleurs-hd.png" alt=""><img class="coin bg" src="img/fleurs-bg.png" alt="">
     <img class="coin hg" src="img/fleurs-hg.png" alt=""><img class="coin bd" src="img/fleurs-bd.png" alt="">
-    <img class="relief branche g" src="img/branche.svg" width="120" height="560" alt=""><img class="relief branche d" src="img/branche.svg" width="120" height="560" alt="">
     <div class="hero-in">
       <p class="logo" aria-hidden="true"><i></i></p>
-      <p class="bsd"><img src="img/he-bsd.png" width="600" height="168" alt="בעזהי״ת" lang="he"></p>
+      <p class="bsd" lang="he" dir="rtl">בס״ד</p>
       <p class="intro" data-t="heroIntro"></p>
       <h1><span class="noms-fr"><img src="img/noms.png" width="1800" height="186" alt="Dovi &amp; Hanni"></span><span class="noms-he" lang="he"><img src="img/he-hatan.png" width="361" height="122" alt="דובער"><img class="et" src="img/et.png" width="269" height="193" alt="ו"><img src="img/he-kalla.png" width="918" height="159" alt="חנה פרלה דינה"></span></h1>
       <p class="date"><span data-t="date"></span></p>
@@ -68,6 +67,7 @@
   </section>
 
   <section class="carte-sec" id="carte">
+    <p class="passouk ap" lang="he" dir="rtl">קול ששון וקול שמחה<br>קול חתן וקול כלה</p>
     <div class="scene"><div class="livret" id="livret">
       <button type="button" class="page page-fr" data-page="fr"><img src="img/carte-fr.jpg" srcset="img/carte-fr.jpg 1500w, img/carte-fr-hd.jpg 2600w" sizes="(max-width:720px) 92vw, 560px" width="1500" height="2128" decoding="async" alt="" data-alt="altFr"></button>
       <button type="button" class="page page-he" data-page="he"><img src="img/carte-he.jpg" srcset="img/carte-he.jpg 1500w, img/carte-he-hd.jpg 2600w" sizes="(max-width:720px) 92vw, 560px" width="1500" height="2128" decoding="async" alt="" data-alt="altHe"></button>
@@ -75,7 +75,7 @@
   </section>
 
   <section class="infos" id="programme">
-    <div class="feuille arche ap"><img class="relief couronne" src="img/guirlande.svg" width="400" height="110" alt="">
+    <div class="feuille arche ap">
       <p class="sur-titre" data-t="progSur"></p>
       <h2><span data-t="date"></span></h2>
       <p class="sous" data-t="date2"></p>
@@ -95,7 +95,7 @@
 
   <section class="rsvp" id="reponse">
     <img class="coin hd" src="img/fleurs-hd.png" alt=""><img class="coin bg" src="img/fleurs-bg.png" alt="">
-    <div class="feuille arche ap"><img class="relief couronne" src="img/guirlande.svg" width="400" height="110" alt="">
+    <div class="feuille arche ap">
       <div id="blocForm">
         <p class="sur-titre" data-t="rsvpSur"></p>
         <h2 data-t="rsvpTitre"></h2>
@@ -127,10 +127,15 @@
   </section>
 
   <footer>
-    <img class="relief guirlande ap" src="img/guirlande.svg" width="400" height="110" alt="">
     <p class="voeu ap" data-t="voeu"></p>
     <div class="familles ap"><p><b data-t="fam1"></b><span data-t="ville1"></span></p><p><b data-t="fam2"></b><span data-t="ville2"></span></p></div>
     <div class="familles-pensee ap"><h3 data-t="penseeTitre"></h3><ul id="pensee"></ul></div>
+    <figure class="rabbi ap">
+      <img src="img/rabbi.png" width="740" height="720" loading="lazy" data-alt="altRabbi" alt="">
+      <blockquote data-t="rabbi"></blockquote>
+      <figcaption data-t="rabbiNote"></figcaption>
+    </figure>
+    <p class="yechi ap" lang="he" dir="rtl">יחי אדוננו מורנו ורבינו מלך המשיח לעולם ועד</p>
   </footer>
 </main>
 <section id="merci" hidden tabindex="-1">

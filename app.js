@@ -3,23 +3,25 @@
 const C = window.CONFIG, $ = id => document.getElementById(id), B = document.body, H = document.documentElement;
 const T = {
 fr: { ouvTexte:'Une invitation vous attend', ouvrir:'Touchez le sceau pour ouvrir',
- heroIntro:"Les familles Zaetz et Ladayov remercient Hachem d’avoir la joie de vous convier au mariage de leurs enfants", date:'Mercredi 20 janvier 2027', date2:'12 Chevat 5787', jours:'jours', heures:'heures', minutes:'minutes', secondes:'secondes', voirCarte:'Voir la carte',
+ heroIntro:"Les familles Zaetz et Ladayov remercient Hachem d’avoir la joie de vous convier au mariage de leurs enfants", date:'Mercredi 20\u00a0Janvier\u00a02027', date2:'12 Chevat 5787', jours:'jours', heures:'heures', minutes:'minutes', secondes:'secondes', voirCarte:'Voir la carte',
  carteTitre:'Avec joie et émotion', altFr:'Carte d’invitation en français : mariage de Dovi et Hanni, mercredi 12 Chevat 5787, 20 janvier 2027, Kabalat Panim à 17h30, Houppa à 18h30, réception à 20h30, Les Salons du Collectionneur, 51-57 rue de Courcelles, Paris. Agrandir', altHe:'Carte d’invitation en hébreu. Agrandir',
  progTitre:'Le programme', t1:'17h30', h1:'Kabalat Panim', t2:'18h30', h2:'Houppa', t3:'20h30', h3:'Réception', lieu:'Les Salons du Collectionneur', agenda:'Agenda', jourCourt:'Mer.', waze:'Itinéraire Waze', calendrier:'Ajouter au calendrier',
  rsvpTitre:'Serez-vous des nôtres ?', prenom:'Prénom', nom:'Nom', carteSur:'L’invitation', progSur:'Le jour J', rsvpSur:'Votre réponse', rsvpSous:'Merci de confirmer votre présence.', famille:'Invité(e) par la famille', famA:'Zaetz', famB:'Ladayov', presence:'Serez-vous présent(e) ?', oui:'Oui, avec joie', non:'Non, je ne pourrai pas', nombre:'Nombre de personnes', nombreAide:'Vous compris.', nbLigne:'Personnes', hommes:'Hommes', femmes:'Femmes', enfants:'Enfants', total:'Total :', phPrenom:'Yossef', phNom:'Cohen', phMessage:'Mazal Tov !', message:'Un mot pour les mariés (facultatif)', envoyer:'Envoyer ma réponse', envoi:'Envoi en cours…',
  errPrenom:'Indiquez votre prénom.', errNom:'Indiquez votre nom.', errFamille:'Choisissez la famille qui vous invite.', errPresence:'Choisissez oui ou non.', errNombre:'Indiquez combien de personnes viendront.', errEnvoi:'La réponse n’est pas partie. Vérifiez votre connexion et réessayez : rien de ce que vous avez écrit n’est perdu.', errConfig:'Les réponses ne sont pas encore ouvertes. Revenez bientôt.', demo:'Mode aperçu : cette réponse n’a pas été enregistrée.',
  merciOui:'Merci, à très bientôt !', merciOuiTxt:'Votre présence est bien notée. Nous avons hâte de partager ce jour avec vous.', merciNon:'Merci pour votre réponse', merciNonTxt:'Vous serez avec nous par la pensée.', modifier:'Modifier ma réponse', retour:'Revoir l’invitation', dejaTitre:'Merci', dejaNon:'Votre réponse est bien notée. Vous serez avec nous par la pensée.', personne:'personne', personnes:'personnes',
  son1:'Activer la musique', son0:'Couper la musique', sonErr:'La musique n’a pas pu se charger.',
+ rabbi:'Mazal Tov ! Que ce soit une construction éternelle basée sur la Thora et les Mitsvot et que votre vie soit heureuse dans tous les domaines.', rabbiNote:'(Fac-similé de la Bra’ha du Rabbi)', altRabbi:'Écriture manuscrite du Rabbi',
  voeu:'C’est avec une foi inébranlable que nous attendons l’accomplissement de la prophétie du Rabbi. Machiah arrive ! Puissions-nous célébrer le mariage à Yeroushalaïm', fam1:'Famille Zaetz', ville1:'Crown Heights, NY', fam2:'Famille Ladayov', ville2:'Sarcelles, France', fermer:'Fermer', espaceAdmin:'Espace admin', closTitre:'Les réponses sont closes', closTxt:'Merci à tous ! Pour toute question, contactez directement les familles.',
  penseeTitre:'Une pensée pour', pensee:['Mr et Mme Yossef Perez & Yuta Zaetz z”l','Mr et Mme Yaacov & Sarah Tordjman z”l','Rabbi Ytshak Hai & Freha Frieda Ladayov z”l','Mr et Mme Reouven Avraham & Rachel Lahiany z”l','Rav Elhanane Meir Ladayov z”l'] },
 en: { ouvTexte:'An invitation awaits you', ouvrir:'Tap the seal to open',
- heroIntro:'With heartfelt gratitude to Hashem, the Zaetz and Ladayov families have the joy of inviting you to the wedding of their children', date:'Wednesday, January 20, 2027', date2:'12 Shevat 5787', jours:'days', heures:'hours', minutes:'minutes', secondes:'seconds', voirCarte:'View the invitation',
+ heroIntro:'With heartfelt gratitude to Hashem, the Zaetz and Ladayov families have the joy of inviting you to the wedding of their children', date:'Wednesday, January\u00a020,\u00a02027', date2:'12 Shevat 5787', jours:'days', heures:'hours', minutes:'minutes', secondes:'seconds', voirCarte:'View the invitation',
  carteTitre:'With joy and gratitude', altFr:'English invitation card: wedding of Dovi and Hanni, Wednesday 12 Shevat 5787, January 20, 2027, Kabalas Ponim at 5:30 PM, Chuppah at 6:30 PM followed by the reception, Les Salons du Collectionneur, 51–57 Rue de Courcelles, Paris. Enlarge', altHe:'Hebrew invitation card. Enlarge',
  progTitre:'The schedule', t1:'5:30 PM', h1:'Kabalas Ponim', t2:'6:30 PM', h2:'Chuppah', t3:'8:30 PM', h3:'Reception', lieu:'Les Salons du Collectionneur', agenda:'Calendar', jourCourt:'Wed', waze:'Directions in Waze', calendrier:'Add to calendar',
  rsvpTitre:'Will you join us?', prenom:'First name', nom:'Last name', carteSur:'The invitation', progSur:'The big day', rsvpSur:'Your reply', rsvpSous:'Kindly let us know if you will attend.', famille:'Invited by the family', famA:'Zaetz', famB:'Ladayov', presence:'Will you attend?', oui:'Yes, with joy', non:'No, I won’t be able to', nombre:'Number of guests', nombreAide:'Including yourself.', nbLigne:'Guests', hommes:'Men', femmes:'Women', enfants:'Children', total:'Total:', phPrenom:'Moshe', phNom:'Levy', phMessage:'Mazal Tov!', message:'A few words for the couple (optional)', envoyer:'Send my reply', envoi:'Sending…',
  errPrenom:'Please enter your first name.', errNom:'Please enter your last name.', errFamille:'Please choose the family inviting you.', errPresence:'Please choose yes or no.', errNombre:'Please tell us how many people will come.', errEnvoi:'Your reply was not sent. Check your connection and try again: nothing you wrote is lost.', errConfig:'Replies are not open yet. Please come back soon.', demo:'Preview mode: this reply was not saved.',
  merciOui:'Thank you, see you soon!', merciOuiTxt:'Your attendance is noted. We look forward to celebrating with you.', merciNon:'Thank you for your reply', merciNonTxt:'You will be with us in spirit.', modifier:'Change my reply', retour:'Back to the invitation', dejaTitre:'Thank you', dejaNon:'Your reply is noted. You will be with us in spirit.', personne:'person', personnes:'people',
  son1:'Turn the music on', son0:'Turn the music off', sonErr:'The music could not load.',
+ rabbi:'Mazal Tov! May it be an everlasting edifice founded on the Torah and Mitzvos, and may your life be happy in every way.', rabbiNote:'(Facsimile of the Rebbe’s handwritten blessing)', altRabbi:'The Rebbe’s handwriting',
  voeu:'With heartfelt prayers for the immediate redemption', fam1:'Zaetz Family', ville1:'Crown Heights, NY', fam2:'Ladayov Family', ville2:'Sarcelles, France', fermer:'Close', espaceAdmin:'Admin', closTitre:'Replies are now closed', closTxt:'Thank you all! For any question, please contact the families directly.',
  penseeTitre:'In loving memory of', pensee:['Mr. and Mrs. Yosef Perez & Yuta Zaetz z"l','Mr. and Mrs. Yaacov & Sarah Tordjman z"l','Rabbi Ytshak Hai & Freha Frieda Ladayov z"l','Mr. and Mrs. Reouven Avraham & Rachel Lahiany z"l','Rav Elhanane Meir z"l'] },
 he: { ouvTexte:'הזמנה מחכה לכם', ouvrir:'געו בחותם לפתיחה',
@@ -30,6 +32,7 @@ he: { ouvTexte:'הזמנה מחכה לכם', ouvrir:'געו בחותם לפתי�
  errPrenom:'נא לכתוב שם פרטי.', errNom:'נא לכתוב שם משפחה.', errFamille:'נא לבחור משפחה.', errPresence:'נא לבחור כן או לא.', errNombre:'נא לציין כמה אנשים יגיעו.', errEnvoi:'התשובה לא נשלחה. בדקו את החיבור ונסו שוב, מה שכתבתם נשמר.', errConfig:'אישורי ההגעה עדיין לא נפתחו. נסו שוב בקרוב.', demo:'מצב תצוגה: התשובה לא נשמרה.',
  merciOui:'תודה, נתראה בשמחה!', merciOuiTxt:'הגעתכם נרשמה. אנו מצפים לשמוח יחד אתכם.', merciNon:'תודה על תשובתכם', merciNonTxt:'תהיו איתנו בלב.', modifier:'שינוי התשובה', retour:'חזרה להזמנה', dejaTitre:'תודה', dejaNon:'קיבלנו את תשובתכם. תהיו איתנו בלב.', personne:'אדם אחד', personnes:'אנשים',
  son1:'הפעלת המוזיקה', son0:'השתקת המוזיקה', sonErr:'לא ניתן היה לטעון את המוזיקה.',
+ rabbi:'', rabbiNote:'', altRabbi:'כתב יד קדשו של הרבי',
  voeu:'בתקווה לביאת משיח צדקנו בקרוב ממש!', fam1:'משפחת זייץ', ville1:'קראון הייטס, ניו יורק', fam2:'משפחת לדיוב', ville2:'סארסל, צרפת', fermer:'סגירה', espaceAdmin:'כניסת מנהל', closTitre:'ההרשמה נסגרה', closTxt:'תודה לכולם! לשאלות נוספות אפשר לפנות ישירות למשפחות.',
  penseeTitre:'לעילוי נשמת', pensee:['ר׳ יוסף פרץ ויוטא זייץ ז״ל','ר׳ יעקב ושרה תורג׳מן ז״ל','ר׳ יצחק חי ופריחה פרידה לדיוב ז״ל','ר׳ ראובן אברהם ורחל לחיאני ז״ל','ר׳ אלחנן מאיר לדיוב ז״ל'] }
 };
@@ -39,13 +42,24 @@ if (L === 'iw') L = 'he'; if (!T[L]) L = 'fr';
 const t = k => T[L][k];
 
 /* ---- Textes modifiés depuis l'espace admin ---- */
+// Waze : sur Android, un lien https ouvert depuis WhatsApp reste souvent dans le navigateur.
+// On demande donc directement l'application Waze ; si elle manque, Chrome ouvre la page Waze à la place.
+const ANDROID = /Android/i.test(navigator.userAgent);
+function liensWaze(q){
+  const web = `https://www.waze.com/ul?q=${q}&navigate=yes`;
+  document.querySelectorAll('[data-waze]').forEach(e => {
+    if (ANDROID) { e.href = `intent://?q=${q}&navigate=yes#Intent;scheme=waze;package=com.waze;S.browser_fallback_url=${encodeURIComponent(web)};end`; e.removeAttribute('target'); }
+    else e.href = web;
+  });
+}
 const BASE = JSON.parse(JSON.stringify(T)), ADR = '51-57 Rue de Courcelles, 75008 Paris'; let jourJ = Date.parse('2027-01-20T17:30:00+01:00'), musiqueOn = true, ferme = false;
+liensWaze(encodeURIComponent(ADR));
 function reglages(r){
   if (!r || typeof r !== 'object') return;
   for (const l of ['fr','en','he']) for (const k of ['heroIntro','date','date2','t1','t2','lieu','rsvpTitre','merciOuiTxt','merciNonTxt','voeu']) { const v = r[l] && r[l][k]; T[l][k] = typeof v === 'string' && v ? v : BASE[l][k]; }
   const adr = typeof r.adresse === 'string' && r.adresse || ADR, q = encodeURIComponent(adr);
   document.querySelectorAll('[data-adresse]').forEach(e => e.textContent = adr);
-  document.querySelectorAll('[data-waze]').forEach(e => e.href = `https://waze.com/ul?q=${q}&navigate=yes`);
+  liensWaze(q);
   document.querySelectorAll('[data-maps]').forEach(e => e.href = `https://www.google.com/maps/search/?api=1&query=${q}`);
   // Heure de Paris : +01:00 en hiver, +02:00 en été.
   const d = /^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(r.compte || '') ? r.compte : '2027-01-20T17:30', u = Date.parse(d + ':00Z');

@@ -452,7 +452,7 @@ html[lang] footer .familles-pensee h3{font-family:var(--texte);font-size:1.3rem}
 .cire .lumiere{stroke:rgba(255,255,255,.95);stroke-width:.9}
 .cire .rebord{stroke:rgba(255,255,255,.7);stroke-width:1.4}
 .mono{filter:drop-shadow(-.6px -.8px 0 rgba(255,255,255,.95)) drop-shadow(.9px 1.5px .9px rgba(112,88,64,.42))}
-.mono i{background:linear-gradient(160deg,#ffffff,#f4efe8 50%,#e4dacd)}
+.mono i{background:linear-gradient(160deg,#f7e2a8,#dcb265 42%,#b5863a 75%,#d9b46c)}
 .m-mono{width:58px;height:73px}
 .cire::after{background:linear-gradient(105deg,transparent,rgba(255,255,255,.6),rgba(246,226,228,.35),transparent)}
 
@@ -463,14 +463,6 @@ html[lang] footer .familles-pensee h3{font-family:var(--texte);font-size:1.3rem}
 .logo{filter:drop-shadow(-.8px -1px 0 rgba(255,255,255,.95)) drop-shadow(1.1px 1.8px 1.2px rgba(120,94,68,.36))}
 .logo i{width:66px;height:82px;background:linear-gradient(160deg,#fff,#f7f2eb 55%,#ece3d7);filter:none}
 /* Branches fleuries sur les côtés de l'accueil */
-.hero .branche{position:absolute;top:50%;width:clamp(58px,9vw,110px);height:auto;translate:0 -42%;opacity:.95}
-.hero .branche.g{left:clamp(-14px,-1vw,0px)}
-.hero .branche.d{right:clamp(-14px,-1vw,0px);transform:scaleX(-1)}
-@media(min-width:900px){.hero .branche.g{left:4vw}.hero .branche.d{right:4vw}}
-/* Guirlande en couronne en haut des arches, et au-dessus du mot de fin */
-.feuille .couronne{width:min(220px,62%);height:auto;margin:-36px auto 14px}
-:is(#reponse,#programme) .feuille.arche{padding-top:clamp(64px,17vw,92px)}
-footer .guirlande{width:min(300px,78%);height:auto;margin:0 auto 34px}
 /* Cartes : papier pressé, bord gaufré */
 .feuille{background:linear-gradient(180deg,#fffdf9,#fcf6ef);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 2px 6px -2px rgba(110,85,60,.14),0 34px 70px -40px rgba(110,85,60,.42)}
 .feuille::before{border-color:rgba(196,164,112,.5);box-shadow:0 1px 0 rgba(255,255,255,.95),inset 0 1px 0 rgba(255,255,255,.95)}
@@ -482,5 +474,13 @@ footer .guirlande{width:min(300px,78%);height:auto;margin:0 auto 34px}
 .seg{background:rgba(246,239,230,.96)}
 .pouce{background:linear-gradient(180deg,#fff,#f6efe6);box-shadow:inset 0 1px 0 #fff,0 0 0 1px rgba(190,156,104,.38),0 4px 10px -3px rgba(110,85,60,.38)}
 .seg button{color:var(--doux)}.seg [aria-pressed=true]{color:var(--vin)}
-@media(max-width:899px){.hero .branche{top:15%;translate:none;width:clamp(40px,11vw,64px)}.hero .branche.g{left:6px}.hero .branche.d{right:6px}}
 .logo{filter:drop-shadow(-.8px -1px 0 rgba(255,255,255,.95)) drop-shadow(1.2px 2px 1.4px rgba(120,94,68,.42))}
+/* Retouches de la mariée (08/12/2026) : בס״ד, passouk, Bra'ha du Rabbi, Ye'hi */
+.bsd{font-family:var(--he);font-size:1.15rem;letter-spacing:.04em;color:var(--doux);margin:0 0 6px}
+.passouk{font-family:var(--he);font-weight:700;font-size:clamp(1.45rem,5.4vw,2rem);line-height:1.45;color:var(--petrole);text-align:center;margin:28px auto 34px;padding:0 20px}
+.yechi{font-family:var(--he);font-weight:700;font-size:clamp(1.25rem,4.6vw,1.6rem);line-height:1.5;color:var(--vin);max-width:22ch;margin:60px auto 0;text-wrap:balance}
+.rabbi figcaption:empty{display:none}
+/* Lettre du Rabbi : lignes égalisées, un peu plus petite ; traduction à la taille du texte du site */
+.rabbi img{width:min(300px,72vw)}
+.rabbi blockquote{font-size:clamp(1.15rem,3.9vw,1.4rem)}
+.rabbi figcaption{font-size:1rem}
